@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>偽物の予定作成フォーム</title>
+  </head>
+
+  <body>
+    <h1>ブラウザの挙動テスト</h1>
+    <form method="post" action="http://localhost:3000/schedules">
+      <input type="hidden" name="scheduleName" value="CSRF 攻撃で作られた予定" />
+      <input type="hidden" name="memo" value="攻撃サイトから勝手に作成されました" />
+      <input type="hidden" name="candidates" value="2026/05/01 10:00" />
+      <button type="submit">ボタンを押してみてください</button>
+    </form>
+  </body>
+</html>
